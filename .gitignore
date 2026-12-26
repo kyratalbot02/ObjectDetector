@@ -1,0 +1,6 @@
+.env
+data/
+runs/
+*.pt
+*.pth
+.ipynb_checkpoints/

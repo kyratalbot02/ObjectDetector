@@ -1,0 +1,1 @@
+# LogoSpotter: Automated Logo Detection in TV News Broadcasts
